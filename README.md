@@ -8,8 +8,6 @@ Toàn bộ mã nguồn chỉ dùng thư viện chuẩn của Python 3.9+, không
 
 ## 1. Cấu trúc thư mục
 
-Danh sách dưới đây khớp với các file hiện có trong thư mục `d:\A05`.
-
 ```
 A05/
 ├── README.md                     # Tài liệu này
