@@ -243,7 +243,6 @@ OK
 * **Id trùng nhau:** không kiểm tra; đề yêu cầu id duy nhất nhưng chương trình không từ chối id trùng.
 * **Đầu vào không phải mảng JSON:** trả lỗi ra stderr và thoát mã 1. Đề không quy định trường hợp này.
 * **Đọc JSON vào bộ nhớ:** `json.load` đọc toàn bộ mảng; chưa dùng streaming cho file rất lớn.
-* **Git:** lịch sử cục bộ có 3 commit `Task 1` (`cbb3ec2`), `Task 2` (`f1d71fa`), `Task 3` (`858d9d6`) sau commit gốc `first commit`. README này chưa được commit.
 
 ### Cách sử dụng AI & kiểm chứng kết quả
 
