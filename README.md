@@ -6,6 +6,8 @@ Giải pháp cho bài kiểm tra kỹ thuật A05, gồm:
 
 Toàn bộ mã nguồn chỉ dùng thư viện chuẩn của Python 3.9+, không có phụ thuộc bên thứ ba.
 
+GitHub Repository: https://github.com/dangnguyen15/A05
+
 ## 1. Cấu trúc thư mục
 
 ```
